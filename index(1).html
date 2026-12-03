@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Keilahbear ♡</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#4b1022;--deep:#260812;--red:#742b40;--cream:#f8efe2;--gold:#c9a56a;--soft:#ead8c4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--deep);color:var(--cream);font-family:'Cormorant Garamond',serif;overflow-x:hidden}
+button{font:inherit}
+#opening{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:35px 22px;position:relative;overflow:hidden;background:radial-gradient(ellipse at center,#70283d 0%,#40101f 48%,#210710 100%)}
+#opening:before,#opening:after{content:"✦";position:absolute;color:var(--gold);font-size:22px;opacity:.65}
+#opening:before{top:13%;left:12%}#opening:after{bottom:15%;right:13%}
+.top-note{color:var(--gold);font:10px Montserrat,sans-serif;letter-spacing:5px;text-transform:uppercase;margin-bottom:28px}
+.bow{color:#d7a7a5;font-size:48px;line-height:1;margin-bottom:16px;text-shadow:0 4px 18px #16030a}
+.hero-title{font:400 clamp(55px,13vw,94px)/1.15 'Great Vibes',cursive;color:var(--cream);text-shadow:0 5px 25px #16030a}
+.hero-subtitle{font:italic 17px 'Playfair Display',serif;color:#e8cda9;margin-top:14px;letter-spacing:1px}
+.open-btn,.reveal-btn{margin-top:42px;border:1px solid var(--gold);color:var(--cream);background:transparent;padding:13px 30px;letter-spacing:3px;text-transform:uppercase;font:10px Montserrat,sans-serif;cursor:pointer;transition:.3s}
+.open-btn:hover,.reveal-btn:hover{background:var(--gold);color:var(--deep)}
+.tiny-note{margin-top:17px;color:#d8bcae;font-size:14px;font-style:italic}
+.signature-top{position:absolute;bottom:28px;color:#d9bd9b;font:10px Montserrat,sans-serif;letter-spacing:3px}
+section{padding:85px 22px}
+.section-label{color:var(--gold);font:10px Montserrat,sans-serif;letter-spacing:4px;text-transform:uppercase;text-align:center;margin-bottom:16px}
+.section-title{font:400 clamp(32px,8vw,49px) 'Playfair Display',serif;text-align:center;color:var(--cream);margin-bottom:35px}
+#letter-section{background:var(--cream);color:#421726;padding-top:75px;padding-bottom:85px}
+.letter-wrap{max-width:720px;margin:auto;position:relative;padding:clamp(25px,7vw,55px);background:#fffaf1;border:1px solid #d9c5a8;box-shadow:0 15px 45px #16030a35}
+.letter-wrap:before{content:"❧";display:block;text-align:center;color:#a77a55;font-size:35px;margin-bottom:20px}
+.letter-heading{font:italic 26px 'Playfair Display',serif;text-align:center;margin-bottom:28px;color:var(--wine)}
+.letter-text{font-size:18px;line-height:1.85;white-space:pre-line;color:#563443}
+.letter-sign{text-align:right;font:italic 26px 'Great Vibes',cursive;color:#8b3b51;margin-top:30px}
+.letter-bottom{text-align:center;color:#a77a55;font-size:22px;margin-top:30px}
+#time-capsule{background:radial-gradient(ellipse at top,#69263b,#350d1a 70%);text-align:center}
+.capsule-intro{max-width:510px;margin:-15px auto 35px;font-size:18px;line-height:1.7;color:#e8d3c7}
+.capsule-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;max-width:650px;margin:auto}
+.capsule-card{min-height:150px;padding:22px 12px;border:1px solid #c9a56a75;background:#ffffff09;color:var(--cream);cursor:pointer;transition:.3s;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px}
+.capsule-card:hover{transform:translateY(-5px);background:#ffffff16;border-color:var(--gold)}
+.capsule-number{font:11px Montserrat,sans-serif;letter-spacing:3px;color:var(--gold)}
+.capsule-title{font:italic 20px 'Playfair Display',serif}
+.capsule-symbol{font-size:24px;color:#d5a9a3}
+.capsule-message{display:none;max-width:540px;margin:25px auto 0;padding:25px;border:1px solid var(--gold);background:#ffffff0b;animation:appear .4s ease}
+.capsule-message.show{display:block}
+.capsule-message p{font-size:21px;line-height:1.6;color:#f3e2d4}
+.capsule-message span{display:block;color:var(--gold);font:10px Montserrat,sans-serif;letter-spacing:3px;margin-top:17px}
+#reasons{background:#f5eadd;color:var(--wine)}
+.reasons-intro{text-align:center;font-size:18px;color:#805b60;margin:-18px auto 35px;max-width:450px}
+.reasons-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:700px;margin:auto}
+.reason{background:#fffaf2;border:1px solid #dfc9ad;padding:20px 12px;text-align:center;min-height:95px;display:flex;align-items:center;justify-content:center;gap:8px;flex-direction:column;transition:.3s}
+.reason:hover{transform:translateY(-4px)}
+.reason strong{font:11px Montserrat,sans-serif;color:#a77a55;letter-spacing:2px}
+.reason span{font:italic 19px 'Playfair Display',serif}
+#finale{min-height:75svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse at center,#70283d,#260812 75%);padding:80px 22px}
+.final-bow{font-size:55px;color:#d7a7a5;margin-bottom:20px}
+.final-title{font:400 clamp(45px,11vw,75px) 'Great Vibes',cursive;color:var(--cream);margin-bottom:15px}
+.final-text{max-width:500px;font-size:19px;line-height:1.7;color:#e8d3c7}
+.reveal-btn{margin-top:32px}
+.final-reveal{display:none;max-width:500px;margin-top:30px;padding:25px;border:1px solid #c9a56a80;background:#ffffff0b;animation:appear .5s ease}
+.final-reveal.show{display:block}
+.final-reveal p{font:italic 24px/1.6 'Playfair Display',serif;color:#f4e5d8}
+.final-credit{margin-top:28px;color:#d9bd9b;font:10px Montserrat,sans-serif;letter-spacing:3px}
+footer{background:#1b060d;padding:25px 15px;text-align:center;color:#c9a56a;font:9px Montserrat,sans-serif;letter-spacing:3px;line-height:2}
+.floating{position:fixed;pointer-events:none;z-index:10;animation:floatUp 5s linear forwards;opacity:0}
+@keyframes floatUp{0%{transform:translateY(0) rotate(0);opacity:0}15%{opacity:.7}100%{transform:translateY(-100vh) rotate(35deg);opacity:0}}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:430px){.capsule-grid{gap:9px}.capsule-card{min-height:135px;padding:16px 8px}.capsule-title{font-size:17px}.letter-text{font-size:17px}.reason{padding:17px 8px}.reason span{font-size:17px}}
+</style>
+</head>
+<body>
+<header id="opening">
+  <div class="top-note">a little something for someone special</div>
+  <div class="bow">୨୧</div>
+  <h1 class="hero-title">For My Keilahbear</h1>
+  <p class="hero-subtitle">a little celebration of you and everything you are</p>
+  <button class="open-btn" onclick="openBirthday()">open your surprise</button>
+  <p class="tiny-note">made with so much love, just for you ♡</p>
+  <div class="signature-top">MADE BY LAUREN · ALWAYS IN ALL WAYS</div>
+</header>
+<main id="main-content" style="display:none;">
+<section id="letter-section">
+  <p class="section-label">a letter from me to you</p>
+  <h2 class="section-title">To My Dearest Keilah</h2>
+  <div class="letter-wrap">
+    <h3 class="letter-heading">awieee, my Keilahbear!</h3>
+    <div class="letter-text">awieee, i know that i sound corny rn. u don't like cheesy things, but here i am bwhqhqhq wew.
+
+hi, amber, keilah, kei, keichi, keilahbear, lala. my ghod, idk how to start this message. idk how many times i've written a letter for u, so i feel like i'm just repeating the same things over and over again bwhahaha.
+
+anw, happiest 18th birthday, my keilahbear! i hope you're genuinely happy right now. i don't wanna see u sad, not because sadness is something u should never feel, but because i wish life would be a little kinder to u. u deserve everything good in this world. if only i could give the whole world to u, i really would. i'm glad that u get to celebrate this special milestone with the people who love u, and i hope you'll remember today as one of the happiest days of your life.
+
+keilah, u are so talented, brainy, and beautiful. halos lahat na yata nasa'yo na, please learn to embrace those things. see them as something to treasure rather than something to be insecure about. i hope you'll learn to appreciate yourself the way other people appreciate u, because sometimes, i wish u could see yourself from my perspective.
+
+i know that we're comfortable with each other, but i hope dumating sa point na you'll become comfortable enough to ask for help, too. i know na sanay ka nang sarilinin lahat and keep things to yourself, but please don't feel like u always have to figure everything out alone. i'm here. and i hope u never feel like you're bothering me whenever u need someone to listen. one of my purposes in life is to help u, make u feel seen and loved, and remind u that u don't have to earn the care that people give u.
+
+as u enter another chapter of your life, i hope u don't pressure yourself too much. there's no need to have everything figured out just because you're turning 18. take your time, make mistakes, discover new things, and allow yourself to grow at your own pace. i hope u get to experience things that make u feel alive, meet people who genuinely appreciate u, and achieve all the things you've been quietly wishing for.
+
+and please, don't ever think that u have to be the best version of yourself all the time. u can be a mess, u can be confused, u can have days when u don't feel like yourself. i'll still be here, cheering for u, listening to your endless kwentos, and reminding u of how capable u are whenever u forget.
+
+i hope our friendship lasts through all the versions of ourselves that we're yet to become. i wanna see u graduate, achieve your dreams, build the life u've always wanted, and experience all the little things you've been looking forward to. i wanna be there not just for the big celebrations but also for the ordinary days that turn out to be worth remembering.
+
+thank u for being my baby, my best friend, and one of the people i genuinely want to keep in my life. i may not always know the right words to say, and i know i can be annoying sometimes (sometimes lang naman, bwhahaha), but please know that i'll always wish the best for u.
+
+happy 18th birthday again, my keilahbear. i love u so much! please be happy, take care of yourself, and never settle for anything less than the love and kindness u deserve. here's to more birthdays, more memories, more chikas, and more years of us being us.</div>
+    <div class="letter-sign">always in all ways, ♡</div>
+    <div class="letter-bottom">❧</div>
+  </div>
+</section>
+<section id="time-capsule">
+  <p class="section-label">a little time capsule</p>
+  <h2 class="section-title">Open When You Need It</h2>
+  <p class="capsule-intro">i made a few little reminders for u. choose whichever one u need to hear today.</p>
+  <div class="capsule-grid">
+    <button class="capsule-card" onclick="showCapsule(0)"><span class="capsule-symbol">♡</span><span class="capsule-number">01</span><span class="capsule-title">when you doubt yourself</span></button>
+    <button class="capsule-card" onclick="showCapsule(1)"><span class="capsule-symbol">✧</span><span class="capsule-number">02</span><span class="capsule-title">when life gets difficult</span></button>
+    <button class="capsule-card" onclick="showCapsule(2)"><span class="capsule-symbol">❀</span><span class="capsule-number">03</span><span class="capsule-title">when you need a reminder</span></button>
+    <button class="capsule-card" onclick="showCapsule(3)"><span class="capsule-symbol">୨୧</span><span class="capsule-number">04</span><span class="capsule-title">when you miss us</span></button>
+  </div>
+  <div class="capsule-message" id="capsule-message"><p id="capsule-text"></p><span>A LITTLE REMINDER FROM YOUR BEST FRIEND</span></div>
+</section>
+<section id="reasons">
+  <p class="section-label">eighteen little reminders</p>
+  <h2 class="section-title">18 Things I Love About You</h2>
+  <p class="reasons-intro">because one birthday isn't enough to celebrate all the things that make u, u.</p>
+  <div class="reasons-grid" id="reasons-grid"></div>
+</section>
+<section id="finale">
+  <div class="final-bow">୨୧</div>
+  <p class="section-label">one last thing...</p>
+  <h2 class="final-title">Before You Go</h2>
+  <p class="final-text">there's one more thing i want u to remember. and yes, this is me being cheesy again. bwhahaha.</p>
+  <button class="reveal-btn" onclick="revealFinal()">one last surprise</button>
+  <div class="final-reveal" id="final-reveal"><p>if i could choose the people i'd get to meet in this lifetime all over again, i'd still choose to meet u.<br><br>happy birthday, my keilahbear. here's to all the versions of us that are yet to come. ♡<br><br>always in all ways.</p></div>
+  <div class="final-credit">MADE BY LAUREN · WITH LOVE, ALWAYS</div>
+</section>
+<footer>MADE BY LAUREN ♡<br>ALWAYS IN ALL WAYS</footer>
+</main>
+<script>
+function openBirthday(){document.getElementById('main-content').style.display='block';document.getElementById('letter-section').scrollIntoView({behavior:'smooth'});celebrate()}
+const capsuleMessages=[
+"keilah, please don't be too hard on yourself. u have so many things to be proud of, even the little things u tend to overlook. u don't have to prove your worth to anyone. i hope u know how amazing u are, even on days when u can't see it yourself. ♡",
+"i know things won't always go the way u want them to, but please remember that one difficult day doesn't define your entire life. take a breath, take your time, and don't be afraid to ask for help. u don't have to do everything alone.",
+"you are loved, appreciated, and important. not because of what u achieve, how talented u are, or how much u do for others. simply because you're you. never forget that.",
+"remember all our random conversations, chikas, and little moments? i hope we get to make a thousand more. no matter how busy life gets or how much we change, i hope we'll always find our way back to each other. ♡"
+];
+function showCapsule(index){const box=document.getElementById('capsule-message');document.getElementById('capsule-text').textContent=capsuleMessages[index];box.classList.remove('show');void box.offsetWidth;box.classList.add('show')}
+const reasons=["your beautiful heart","your intelligence","your talent","your kindness","your sense of humor","your creativity","your little quirks","your determination","your honesty","the way you care","your uniqueness","your strength","your presence","your random stories","our endless conversations","the memories we've made","the person you're becoming","simply being you"];
+const grid=document.getElementById('reasons-grid');
+reasons.forEach((reason,index)=>{const card=document.createElement('div');card.className='reason';card.innerHTML=`<strong>NO. ${String(index+1).padStart(2,'0')}</strong><span>${reason}</span>`;grid.appendChild(card)});
+function revealFinal(){const reveal=document.getElementById('final-reveal');reveal.classList.toggle('show');if(reveal.classList.contains('show'))celebrate()}
+function celebrate(){const symbols=['♡','✦','✧','❀','୨୧'];for(let i=0;i<22;i++){const item=document.createElement('div');item.className='floating';item.textContent=symbols[Math.floor(Math.random()*symbols.length)];item.style.left=Math.random()*100+'vw';item.style.bottom='-25px';item.style.fontSize=(14+Math.random()*18)+'px';item.style.color=['#e7b9b0','#d5b477','#f7e8d6'][Math.floor(Math.random()*3)];item.style.animationDuration=(4+Math.random()*3)+'s';document.body.appendChild(item);setTimeout(()=>item.remove(),7500)}}
+</script>
+</body>
+</html>
